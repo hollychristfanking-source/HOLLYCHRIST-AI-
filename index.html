@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HOLLYCHRIST AI</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #080808;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  text-align: center;
+  padding: 35px 15px;
+  border-bottom: 1px solid #66512b;
+}
+
+.logo {
+  color: #d9ad42;
+  font-size: 35px;
+  font-weight: bold;
+}
+
+h1 {
+  letter-spacing: 3px;
+}
+
+p {
+  color: #aaa;
+}
+
+.container {
+  padding: 25px;
+  max-width: 650px;
+  margin: auto;
+}
+
+.card {
+  background: #171717;
+  border: 1px solid #66512b;
+  border-radius: 18px;
+  padding: 20px;
+  margin-bottom: 18px;
+}
+
+button {
+  background: #d9ad42;
+  color: black;
+  border: none;
+  padding: 13px 20px;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+textarea {
+  width: 100%;
+  background: #080808;
+  color: white;
+  border: 1px solid #66512b;
+  border-radius: 12px;
+  padding: 15px;
+  margin: 12px 0;
+  min-height: 100px;
+}
+
+#messages {
+  min-height: 120px;
+  max-height: 350px;
+  overflow-y: auto;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #d9ad42;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">HC</div>
+  <h1>HOLLYCHRIST AI</h1>
+  <p>TON STUDIO CRÉATIF INTELLIGENT</p>
+</header>
+
+<main class="container">
+
+  <section class="card">
+    <h2>👑 Bienvenue dans ton studio</h2>
+    <p>Découvre ton assistant créatif intelligent.</p>
+  </section>
+
+  <section class="card">
+    <h2>🧠 HOLLY AI</h2>
+    <div id="messages">
+      <p>Salut ! Bienvenue chez Holly AI.</p>
+    </div>
+
+    <textarea id="message"
+    placeholder="Écris ton message ici..."></textarea>
+
+    <button onclick="sendMessage()">Envoyer</button>
+  </section>
+
+  <section class="card">
+    <h2>🎬 HOLLY ANIMATE</h2>
+    <p>Prépare l'animation de tes photos.</p>
+    <button>Découvrir</button>
+  </section>
+
+  <section class="card">
+    <h2>🎵 HOLLY STUDIO</h2>
+    <p>Ton espace de création musicale.</p>
+    <button>Découvrir</button>
+  </section>
+
+</main>
+
+<footer>
+  HOLLYCHRIST AI © 2026<br>
+  Created by Hollychrist 👑
+</footer>
+
+<script>
+function sendMessage() {
+  const input = document.getElementById("message");
+  const messages = document.getElementById("messages");
+
+  if (!input.value.trim()) return;
+
+  const user = document.createElement("p");
+  user.textContent = "Toi : " + input.value;
+  messages.appendChild(user);
+
+  const reply = document.createElement("p");
+  reply.textContent =
+    "Holly AI : Je suis encore en développement. Mon intelligence sera bientôt connectée.";
+
+  messages.appendChild(reply);
+
+  input.value = "";
+  messages.scrollTop = messages.scrollHeight;
+}
+</script>
+
+</body>
+</html>
